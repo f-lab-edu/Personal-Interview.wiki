@@ -1,1 +1,6 @@
-Welcome to the Personal-Interview wiki!
+
+
+
+### 의사결정
+
+- 
